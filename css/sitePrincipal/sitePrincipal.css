@@ -97,6 +97,7 @@
     max-width: 600px;
     height: 100%;
     overflow: hidden;
+    border-radius: 10px;
 }
 
 .slider video {
@@ -107,6 +108,10 @@
     height: 100%;
     opacity: 0;
     transition: opacity 1s ease-in-out;
+    border-radius: 10px;
+}
+
+video {
     border-radius: 10px;
 }
 
