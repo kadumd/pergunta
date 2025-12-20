@@ -1,6 +1,5 @@
 export default class Controller {
-    constructor(model) {
-        this.model = model
+    constructor() {
         this.eventoBotao()
     }
 
@@ -19,12 +18,9 @@ export default class Controller {
         this.nao.style.left = Math.random() * (window.innerWidth - Number(getComputedStyle(this.nao).width.replace("px", ""))) + "px"
         
         this.nao.style.top = Math.random() * (window.innerHeight - Number(getComputedStyle(this.nao).height.replace("px", ""))) + "px"
-
-        this.model.numeroDeNegacoes()
     }
 
     redirecionar = () => {
-        this.model.numeroDeAfirmacoes()
         this.sitePrincipal.style.display = 'grid'
         this.parteDoPedido.style.display = 'none'
     }

@@ -175,13 +175,6 @@ app.get('/assets/VID-20251006-WA00011.mp4', (req, res) => {
     res.end(fs.readFileSync('./assets/VID-20251006-WA00011.mp4'))
 })
 
-//respostas
-app.get('/verBancoDeRespostas21122009', controller.verBancoDeRespostas)
-
-app.post('/negou', controller.negou)
-
-app.post('/afirmou', controller.afirmou)
-
 app.listen(3000, () => {
     console.log('http://localhost:3000')
 })
