@@ -1,0 +1,53 @@
+#parteDoPedido{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+}
+
+#perguntaDiv {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 30%;
+    width: 100%;
+    text-align: center;
+}
+
+#opcoesButaoDiv {
+    display: flex;
+    align-items: start;
+    justify-content: space-around;
+    height: 70%;
+    width: 100%;
+}
+
+h1 {
+    color: white;
+}
+
+#aceito {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 30%;
+    left: 20%;
+    height: 30px;
+    width: 20%;
+    background-color: aqua;
+    border-radius: 30px;
+}
+
+#recuso {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 30%;
+    left: 60%;
+    height: 30px;
+    width: 20%;
+    background-color: red;
+    border-radius: 30px;
+}
