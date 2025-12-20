@@ -186,6 +186,18 @@ svg {
     height: 1752px;
 }
 
+#svg-declaracao {
+    width: 60px;
+    /* aqui precisa ser o tamanho dos desenhos, 16% */
+    height: 3860px;
+}
+
+#segsvg-declaracao {
+    width: 60px;
+    /* aqui precisa ser o tamanho dos desenhos, 16% */
+    height: 3860px;
+}
+
 path {
     fill: none;
     stroke: rgb(0, 0, 128);
@@ -215,7 +227,7 @@ path {
     background-color: black;
 }
 
-#cartao-declaracao {
+#declaracao-texto {
     display: none;
     flex-direction: column;
     align-items: center;
@@ -240,4 +252,39 @@ path {
     height: 1065px;
     width: 255px;
     color: white;
+}
+
+#opcoesDeTexto {
+    display: none;
+    align-items: center;
+    justify-content: space-around;
+    height: 50px;
+    width: 100%;
+}
+
+#decla {
+    height: 50%;
+    width: 35%;
+    border-radius: 10px;
+    border: solid blue 2px;
+    color: white;
+    background-color: black;
+}
+
+#comoFoiFeito {
+    height: 50%;
+    width: 35%;
+    border-radius: 10px;
+    border: solid blue 2px;
+    color: white;
+    background-color: black;
+}
+
+#comoFoiFeito-texto {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    height: 1215px;
+    width: 100%;
 }
