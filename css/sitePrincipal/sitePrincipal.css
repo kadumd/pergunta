@@ -197,6 +197,18 @@ svg {
     height: 5150px;
 }
 
+#svg-comoFoiFeito {
+    width: 60px;
+    /* aqui precisa ser o tamanho dos desenhos, 16% */
+    height: 1850px;
+}
+
+#segsvg-comoFoiFeito {
+    width: 60px;
+    /* aqui precisa ser o tamanho dos desenhos, 16% */
+    height: 1850px;
+}
+
 path {
     fill: none;
     stroke: rgb(0, 0, 128);
